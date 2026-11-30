@@ -2,6 +2,26 @@
   "_readme": "論文データの一元管理ファイル。cv_JP.html / cv_ENG.html / projects/*.html はこのファイルをJS(js/publications.js)で読み込んで表示する。新しい論文はこのファイルに1エントリ追加するだけでよい。section: journal | international | domestic | patent。表示順はこの配列の順（各セクション内で新しい順に並べる）。日本語論文は in_japanese: true を付けると英語CVで (in Japanese) が付く。",
   "publications": [
     {
+      "id": "j-frontiers2026-haveityourway",
+      "section": "journal",
+      "year": 2026,
+      "authors": {
+        "en": "Atsuya Matsumoto, <u>Kizashi Nakano</u>, Takashige Suzuki, Takato Mizuho, Takuji Narumi, and Hideaki Kuzuoka"
+      },
+      "title": {
+        "en": "Have It Your Way: A Human-in-the-Loop Framework for Generating Personalized Avatar Facial Expressions from Text"
+      },
+      "venue": {
+        "en": "Frontiers in Virtual Reality, 2026"
+      },
+      "links": [
+        {
+          "label": "LINK",
+          "href": "https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.2033238/abstract"
+        }
+      ]
+    },
+    {
       "id": "j-fqp2026-monaka",
       "section": "journal",
       "year": 2026,
@@ -181,15 +201,15 @@
         "en": "Yusuke Arikawa, <u>Kizashi Nakano</u>, Keigo Matsumoto, and Takuji Narumi"
       },
       "title": {
-        "en": "Look Forward, Walk Naturally: Effects of an Extended Downward Field of View on Posture and Immersion in Virtual Stair Walking"
+        "en": "Look Forward, Walk Naturally: Effects of an Extended Downward Field of View on Posture in Virtual Stair Walking"
       },
       "venue": {
-        "en": "IEEE International Symposium on Mixed and Augmented Reality (ISMAR 2026)，2026"
+        "en": "IEEE International Symposium on Mixed and Augmented Reality (ISMAR 2026)，pp.565-574，2026"
       },
       "links": [
         {
-          "label": "LINK",
-          "href": "https://www.ieeeismar.net/2026/papers/"
+          "label": "10.1109/ISMAR70079.2026.00068",
+          "href": "https://doi.org/10.1109/ISMAR70079.2026.00068"
         }
       ]
     },
