@@ -194,6 +194,26 @@
       ]
     },
     {
+      "id": "i-madima2026-deeptastedm",
+      "section": "international",
+      "year": 2026,
+      "authors": {
+        "en": "Karina Karasawa, <u>Kizashi Nakano</u>, and Keiji Yanai"
+      },
+      "title": {
+        "en": "DeepTasteDM: A Real-Time Food Appearance Transformation AR System Using Diffusion Models"
+      },
+      "venue": {
+        "en": "The 10th International Workshop on Multimedia Assisted Dietary Management (MADiMa 2026), in conjunction with ACCV 2026，2026"
+      },
+      "links": [
+        {
+          "label": "LINK",
+          "href": "https://openreview.net/forum?id=yj81TgQ7sJ"
+        }
+      ]
+    },
+    {
       "id": "i-ismar2026-stairs",
       "section": "international",
       "year": 2026,
